@@ -1,0 +1,22 @@
+# Datos y modelos pesados
+data/
+models/*.h5
+models/*.keras
+*.zip
+*.tar.gz
+
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
