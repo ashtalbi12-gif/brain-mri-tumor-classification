@@ -16,6 +16,8 @@ Develop and evaluate a reproducible *Deep Learning* pipeline for medical image c
 
 *(Note: Images are not included in the repository due to file size and privacy; they are downloaded automatically via `kagglehub` in `src/data_prep.py`).*
 
+![Brain MRI Samples](results/Figure_1.png)
+
 ## Repository Structure
 ```text
 brain-mri-tumor-classification/
